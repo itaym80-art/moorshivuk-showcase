@@ -19,7 +19,7 @@ FastAPI, SQLAlchemy, PostgreSQL · React, TypeScript, Tailwind (installable PWA)
 Role-based authorization on the server, hashed passwords and lockout after repeated failed logins.
 
 ## My part
-I built it together with a partner, using Claude Code, for a business I also work in.
+The project began as a university team project that we built together. After the university part ended, I continued developing the system on my own and turned it into a working tool used by the business, where I also work. I develop it with Claude Code.
 
 ## Screenshots
 ### Office
